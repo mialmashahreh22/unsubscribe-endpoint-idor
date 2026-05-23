@@ -1,7 +1,7 @@
 {
-  "name": "Unsubscribe Endpoint IDOR CTF",
+  "name": "Unsubscribe Endpoint IDOR Simulation",
   "short_name": "unsubscribe-",
-  "description": "CTF lab for Unsubscribe Endpoint IDOR",
+  "description": "Realistic CTF simulation for Unsubscribe Endpoint IDOR",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#070b16",
